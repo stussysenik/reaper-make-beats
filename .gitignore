@@ -1,0 +1,6 @@
+Backups/
+Media/
+stems/peaks/
+__pycache__/
+*.pyc
+.DS_Store
